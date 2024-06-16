@@ -20,7 +20,7 @@ Many graphics engines, including Unity and Unreal Engine, offer shader creation 
 ### Is Using Graphs for Shaders worse for performance?
 This project aims to determine whether creating shaders through visual graphs is more performance-intensive than writing shaders directly in HSLS. The hypothesis is that while Shader Graphs offer ease of use, they might introduce additional overhead that could affect performance.
 
-## advantages
+## Advantages
 ### Advantages of Using Shader Graph
 1. Ease of Use: Shader Graph provides a node-based interface that simplifies the creation and adjustment of shaders without needing to write complex code. This visual representation helps in quickly understanding and modifying the shader logic, making it accessible to artists and designers​
 
