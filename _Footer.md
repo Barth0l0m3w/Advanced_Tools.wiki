@@ -51,8 +51,8 @@ Performance Testing: The project incrementally loaded more shaders until a notic
 [Graph Tutorial Part 2](https://www.youtube.com/watch?v=FWO4k4-vXXA&t=4s)
 
 ## Results
-<img src="https://github.com/Barth0l0m3w/Advanced_Tools/blob/master/Assets/Assets/fpsPerformance.png" width="550">
-<img src="https://github.com/Barth0l0m3w/Advanced_Tools/blob/master/Assets/Assets/GPUTest.png" width="550">
+<img src="https://github.com/Barth0l0m3w/Advanced_Tools/blob/master/Assets/Assets/fpsPerformance.png" width="500">
+<img src="https://github.com/Barth0l0m3w/Advanced_Tools/blob/master/Assets/Assets/GPUTest.png" width="500">
 
 ## Analysis
 An analysis of the FPS data recorded in Excel, shows;
