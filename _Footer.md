@@ -6,7 +6,7 @@ In this project, I aimed to compare the performance of shaders created using Uni
 ## Shaders
 Shaders are programs that dictate how vertices and pixels are processed to render images on the screen. They are used in various stages of the graphics pipeline to control the visual appearance of objects in 2D and 3D space. Shaders are essential in gaming, simulations, and visual effects to achieve realistic lighting, shading, and textures.
 
-### Usage?
+### Usage
 Shaders are essential in modern graphics engines. They are used in:
 
 * Video games
@@ -14,10 +14,10 @@ Shaders are essential in modern graphics engines. They are used in:
 * Real-time simulations
 * Augmented and virtual reality applications
 
-Multiple Engines Use Blueprints and HSLS
+Multiple engines use blueprints and HSLS.
 Many graphics engines, including Unity and Unreal Engine, offer shader creation tools. These can be high-level, visual tools like Shader Graphs or low-level, code-based tools like HSLS. While blueprints (visual scripting) are widely used for their ease of use and rapid prototyping, HSLS is often preferred for its flexibility and performance.
 
-### Is Using Graphs for Shaders worse for performance?
+### Is Using Graphs for Shaders Worse for Performance?
 This project aims to determine whether creating shaders through visual graphs is more performance-intensive than writing shaders directly in HSLS. The hypothesis is that while Shader Graphs offer ease of use, they might introduce additional overhead that could affect performance.
 
 ## Advantages
@@ -33,7 +33,7 @@ This project aims to determine whether creating shaders through visual graphs is
 ### Advantages of HLSL
 1. Fine-Grained Control and Optimization: HLSL provides developers with low-level access to the graphics hardware, allowing for fine-tuned optimizations that can be crucial for performance-critical applications. This level of control enables developers to write highly efficient shader code that can make the most of the available GPU resources.
 
-2. Flexibility and Power: HLSL allows for the creation of complex and custom shaders that might be challenging to achieve with node-based tools like Shader Graph. This flexibility is particularly important for advanced rendering techniques and effects that require precise control over the shading process.
+2. Flexibility and Power: HLSL allows for the creation of complex and custom shaders that might be challenging to achieve with node-based tools like Shader Graph. This flexibility is particularly important for advanced rendering techniques and effects requiring precise shading process control.
 
 3. Extensive Documentation and Community Support: As a well-established language, HLSL has extensive documentation and a large community of developers. This makes it easier to find resources, tutorials, and solutions to common problems, thereby facilitating a smoother development process.
 
@@ -55,12 +55,12 @@ Performance Testing: The project incrementally loaded more shaders until a notic
 <img src="https://github.com/Barth0l0m3w/Advanced_Tools/blob/master/Assets/Assets/GPUTest.png" width="400">
 
 ## Analysis
-An analysis of the FPS data recorded in Excel, shows;
+An analysis of the FPS data recorded in Excel shows;
 
 FPS Performance: Both Shader Graph and HLSL show a similar decline in FPS as the number of shaders increases, indicating comparable performance under load.
 
 GPU Usage: GPU usage increases steadily with the number of shaders for both Shader Graph and HLSL, demonstrating that both methods effectively utilize GPU resources.
 
 ## Conclusion
-The analysis shows that Shader Graphs and HSLS shaders offer similar performance in terms of FPS and GPU usage. However, Shader Graphs provides several advantages in terms of usability, flexibility, and integration in Unity with advanced rendering pipelines like HDRP and URP. These benefits make Shader Graphs an attractive option for developers and artists looking to create high-quality shaders in Unity without delving into complex shader programming. Though combining Shader Graph with HLSL through the Custom Function node allows developers to harness the best of both worlds: the ease of visual programming and the flexibility of custom code​.
+The analysis shows that Shader Graphs and HSLS shaders offer similar performance in terms of FPS and GPU usage. However, Shader Graphs provides several advantages in terms of usability, flexibility, and integration in Unity with advanced rendering pipelines like HDRP and URP. These benefits make Shader Graphs an attractive option for developers and artists looking to create high-quality shaders in Unity without delving into complex shader programming. However, combining Shader Graph with HLSL through the Custom Function node allows developers to harness the best of both worlds: the ease of visual programming and the flexibility of custom code​.
 
